@@ -1,0 +1,17 @@
+# Normalize EOL for all files that Git considers text files.
+* text=auto eol=lf
+
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.xcf filter=lfs diff=lfs merge=lfs -text
+
+/** export-ignore
+/README* !export-ignore
+/LICENSE* !export-ignore
+/combine_objects.py !export-ignore
+/godot_robot.* !export-ignore
+/robot_body.tres !export-ignore
+/textures !export-ignore
+/textures/** !export-ignore
