@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c5r0wkx7m2tqe"]
+
+[ext_resource type="Texture2D" uid="uid://ihhbgnkwo51f" path="res://godot_robot/textures/robot_ao.png" id="1_v3n8q"]
+[ext_resource type="Texture2D" uid="uid://c83j1l0hl1ong" path="res://godot_robot/textures/palette_godot.png" id="2_k7p4m"]
+
+[resource]
+resource_name = "Body"
+albedo_texture = ExtResource("2_k7p4m")
+roughness = 0.12
+clearcoat_enabled = true
+clearcoat_roughness = 0.05
+ao_enabled = true
+ao_light_affect = 0.3
+ao_texture = ExtResource("1_v3n8q")
+ao_on_uv2 = true
+texture_filter = 0
