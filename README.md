@@ -2,7 +2,7 @@
 
 [Download GLB](/godot_robot/godot_robot.glb?raw=true)
 
-[Web Preview](/godot_robot/godot_robot.glb?raw=true)
+[Web Preview](https://1hue.dev/demos/godot-robot-glb-cc0-download/view)
 
 ![Free game-ready Godot Robot 3D asset for download](/.github/cover-sq.webp)
 
