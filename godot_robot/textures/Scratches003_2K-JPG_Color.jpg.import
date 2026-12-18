@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cgoctypg0bf6p"
-path.s3tc="res://.godot/imported/Scratches003_2K-JPG_Color.jpg-229bcd998b6ba641869b164fe4c13b41.s3tc.ctex"
+path.s3tc="res://.godot/imported/Scratches003_2K-JPG_Color.jpg-d79f8e2b394841cb06f1c0760371c782.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://textures/Scratches003_2K-JPG_Color.jpg"
-dest_files=["res://.godot/imported/Scratches003_2K-JPG_Color.jpg-229bcd998b6ba641869b164fe4c13b41.s3tc.ctex"]
+source_file="res://godot_robot/textures/Scratches003_2K-JPG_Color.jpg"
+dest_files=["res://.godot/imported/Scratches003_2K-JPG_Color.jpg-d79f8e2b394841cb06f1c0760371c782.s3tc.ctex"]
 
 [params]
 

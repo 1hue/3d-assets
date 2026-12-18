@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c5r0wkx7m2tqe"]
+
+[ext_resource type="Texture2D" uid="uid://ihhbgnkwo51f" path="res://godot_robot/textures/robot_ao.png" id="1_v3n8q"]
+
+[resource]
+resource_name = "Body"
+vertex_color_use_as_albedo = true
+roughness = 0.12
+clearcoat_enabled = true
+clearcoat_roughness = 0.05
+ao_enabled = true
+ao_light_affect = 0.3
+ao_texture = ExtResource("1_v3n8q")

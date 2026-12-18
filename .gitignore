@@ -2,3 +2,4 @@
 *.blend[0-9]*
 blender_tx/
 /external/
+dist/

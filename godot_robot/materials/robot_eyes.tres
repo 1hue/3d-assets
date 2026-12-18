@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c6t1ilgqqx2ps"]
+
+[resource]
+resource_name = "Eyes"
+albedo_color = Color(0.537, 0.798, 0.978, 1)
+roughness = 0.2
+emission_enabled = true
+emission = Color(0.38, 0.735, 1, 1)
+emission_energy_multiplier = 8.0
+clearcoat_roughness = 0.05
