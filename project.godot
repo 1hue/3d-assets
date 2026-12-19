@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="3D Assets"
+config/name="1hue Assets 3D"
 run/main_scene="uid://ess4ld1qeyx8"
 config/features=PackedStringArray("4.8", "Forward Plus")
 

@@ -8,11 +8,11 @@
 
 ## Stats
 
-|       | With bevel | Without bevel |
-| ----- | ---------: | ------------: |
-| Verts |      2,129 |         1,945 |
-| Faces |      2,152 |         1,952 |
-| Tris  |      4,226 |         3,858 |
+|       | No bevel | With bevel |
+| ----- | -------: | ---------: |
+| Verts |    1,945 |      2,521 |
+| Faces |    1,954 |      2,495 |
+| Tris  |    3,857 |      5,006 |
 
 ## Features
 
