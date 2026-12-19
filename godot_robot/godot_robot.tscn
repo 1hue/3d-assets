@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ess4ld1qeyx8"]
 
 [ext_resource type="Texture2D" uid="uid://sh7eqbbr21qf" path="res://godot_robot/textures/texture_08.png" id="1_owfdt"]
-[ext_resource type="ArrayMesh" uid="uid://c4evuuf86c08m" path="res://godot_robot/robot_lod0.tres" id="2_owfdt"]
+[ext_resource type="ArrayMesh" uid="uid://ds5y2y4khry1j" path="res://godot_robot/robot_lod0.tres" id="2_owfdt"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_5hfv0"]
 sky_top_color = Color(0.5103, 0.6451651, 0.81, 1)

@@ -1,4 +1,4 @@
-# Godot Robot (GLB, CC0)
+# Godot Robot (GLB, FBX, CC0)
 
 [Download GLB](/godot_robot/godot_robot.glb?raw=true)
 
